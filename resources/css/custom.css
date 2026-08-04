@@ -1,0 +1,947 @@
+.main-body{
+    width: 100%;
+    font-family: 'Pyidaungsu', sans-serif;
+    box-sizing: border-box !important;
+}
+/* for all  container */
+@media (max-width: 990px) {
+  /* … */
+  .main-body{
+    width: 100%;
+    font-family: 'Pyidaungsu', sans-serif;
+    box-sizing: border-box !important;
+  }
+  .top-nav-container{
+    width: 100% !important;
+    padding: 1% !important;
+    margin: 0 auto !important;
+    display: inline;
+  }
+  .logo-container{
+    width: 100% !important;
+    padding: 0;
+    margin: 0 auto;
+  }
+}
+
+/* end of for all container */
+
+/* for top nav  */
+.top-nav-ul{
+    padding-left:0 !important;
+    font-family: 'Pyidaungsu', sans-serif !important;
+    font-size: 0.7rem !important;
+    color:#78899b;
+    font-weight: bold;
+}
+.sign-in{
+    float:right;
+    font-family: 'Pyidaungsu', sans-serif !important;
+    font-size: 13px !important;
+    color:#78899b;
+    font-weight: bold;
+    text-decoration: none;
+}
+.top-nav-ul .top-nav{
+    color:#78899b;
+    margin-right:15px;
+    padding-bottom:5px;
+    text-decoration: none;
+}
+.top-nav-ul .top-nav:hover , .sign-in:hover{
+    color:#e74c3c;
+    text-decoration: none;
+}
+
+/* end of for top nav  */
+/* start of logo */
+.logo-container{
+    height: 8vh;
+    margin-bottom: 10px;
+}
+/* start of header */
+.header-row{
+  height: 50px;
+  background-color: #3d566e;
+  border-bottom: 3px solid #e74c3c;
+  font-weight: bold;
+  font-family: 'Pyidaungsu', sans-serif;
+  min-height: 50px;
+}
+.header-container{
+    width: 100%;
+    height: auto;
+    background-color: #3d566e;
+    
+}
+.navbar-nav li {
+    border-right: 1px solid #44617d;
+}
+
+/* dropdown hover behavior */
+.navbar-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+.navbar-nav .nav-item.dropdown:hover > .nav-link {
+    color: #fc0707;
+}
+
+.navbar-nav .nav-item.dropdown .dropdown-menu {
+    margin-top: -1px;
+}
+
+.dropdown-menu a.dropdown-item {
+    color: #fff;
+}
+
+.dropdown-menu a.dropdown-item:hover {
+    background-color: #ffffff14;    
+    transform: translateX(10px);
+    transition: transform 0.5s ease-in-out;
+    color: #3d566e;
+}
+
+
+/* for slide show  */
+/* Main layout container */
+    .showcase-wrapper {
+      max-width: 800px;
+      margin: 10px auto;
+    }
+
+    .carousel-container {
+      position: relative;
+      /* box-shadow: 0 4px 15px rgba(0,0,0,0.1); */
+      overflow: hidden;
+    }
+    
+    .carousel-item img {
+      height: 450px;
+      object-fit: cover;
+    }
+
+    /* Progress bar styling */
+    .carousel-progress-container {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 6px;
+      /* background-color: rgba(255, 255, 255, 0.3); */
+      z-index: 10;
+    }
+
+    .carousel-progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: #fd0d21;
+      transition: width linear;
+    }
+
+    /* Thumbnail slider gallery styling */
+    .thumbnail-gallery-slider {
+      /* background-color: #1e1e1e; */
+      padding: 15px;
+      border-radius: 0 0 8px 8px;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+    }
+
+    /* Hide scrollbars for a cleaner slider look */
+    .thumbnail-gallery-slider::-webkit-scrollbar {
+      display: none;
+    }
+    .thumbnail-gallery-slider {
+      -ms-overflow-style: none;  
+      scrollbar-width: none;  
+    }
+
+    .thumb-item {
+      flex: 0 0 calc(25% - 9px); /* Shows exactly 4 thumbnails at a time */
+      min-width: 120px;
+      cursor: pointer;
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      opacity: 0.4; /* Dim inactive gallery images */
+    }
+
+    .thumb-item img {
+      width: 100%;
+      height: 90px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* State when a gallery thumbnail matches the active slide */
+    .thumb-item.active-thumb {
+      opacity: 1;
+      transform: scale(1.03);
+      outline: 3px solid #fd0d21;
+    }
+
+    .thumb-item:hover {
+      opacity: 0.8;
+    }
+
+    /* End of slider */
+
+    /* for library */
+    .main-title-container {
+            border-left: 5px solid #d9534f; /* The red bar on the left */
+            padding-left: 10px;
+            margin-bottom: 30px;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+
+        .main-title-bg {
+            background-color: #d9534f;
+            color: white;
+            padding: 5px 15px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .library-card {
+            border: none;
+        }
+
+        .library-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+
+        .library-title {
+            color: #33475b;
+            font-size: 1.25rem;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 10px;
+            font-family: 'Pyidaungsu', sans-serif;
+            font-weight: bold;
+        }
+
+        .library-text {
+            color: #555;
+            line-height: 1.8;
+            text-align: justify;
+            font-size: 0.95rem;
+        }
+/* for photos slider */
+/* Red Header Banner matching the image */
+    .gallery-header-banner {
+      background-color: #e74c3c;
+      color: #ffffff;
+      padding: 10px 20px;
+      display: inline-block;
+      font-weight: bold;
+      font-size: 1.25rem;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+
+    /* Main track wrapper holding navigation arrows and cards */
+    .slider-wrapper {
+      position: relative;
+      padding: 0 45px;
+    }
+
+    .gallery-slider-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 10px 0;
+    }
+
+    /* Hide scrollbar tracks across various engines */
+    .gallery-slider-track::-webkit-scrollbar {
+      display: none;
+    }
+    .gallery-slider-track {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Custom Cards layout mirroring your image */
+    .gallery-card {
+      flex: 0 0 calc(30.333% - 14px);
+      min-width: 250px;
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    /* Container for handling hover over image elements */
+    .image-hover-container {
+      position: relative;
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      background-color: #000;
+    }
+
+    .image-hover-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    /* Hover overlay state covering image canvas */
+    .image-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    /* Target hover behaviors */
+    .gallery-card:hover .image-hover-container img {
+      transform: scale(1.06);
+      opacity: 0.8;
+    }
+
+    .gallery-card:hover .image-overlay {
+      opacity: 1;
+    }
+
+    /* Label caption under the cards matching original document structure */
+    .card-caption-box {
+      padding: 12px 10px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #333333;
+      border-top: 1px solid #eeeeee;
+      min-height: 65px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 500;
+    }
+
+    /* Direct Slider Navigation Arrow buttons overlay */
+    .slider-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 60px;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 5;
+      border-radius: 4px;
+      transition: background-color 0.2s;
+    }
+
+    .slider-nav-btn:hover {
+      background-color: #c0392b;
+    }
+
+    .btn-prev { left: 0; }
+    .btn-next { right: 0; }
+
+    /* Modal Image view specific height constraints */
+    .modal-img-preview {
+      width: 100%;
+      max-height: 450px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+/* for footer */
+
+/* Main custom footer matching the image background color */
+    .custom-footer {
+      background-color: #3b5266; /* Deep slate blue/gray */
+      color: #ffffff;
+      padding: 45px 0 55px 0;
+      position: relative;
+      border-top: 6px solid #e74c3c; /* Top thin red/orange accent bar */
+    }
+
+    /* Section heading designs */
+    .footer-heading {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 25px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Column 1: Custom text alignment adjustments */
+    .about-text {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #dae1e7; /* Light gray-blue readable text */
+      text-align: justify;
+    }
+
+    /* Column 2: Popular tag elements layout */
+    .tags-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag-link {
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      border-radius: 2px;
+      border-left: 3px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.2s ease-in-out;
+    }
+
+    .tag-link:hover {
+      background-color: #e74c3c;
+      color: #ffffff;
+      border-left-color: #ffffff;
+      text-decoration:none;
+    }
+
+    /* Column 3: Books media row list layouts */
+    .book-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .book-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .book-thumbnail {
+      width: 60px;
+      height: 78px;
+      object-fit: cover;
+      background-color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 2px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .book-details {
+      margin-left: 15px;
+    }
+
+    .book-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      line-height: 1.5;
+      color: #ffffff;
+      text-decoration: none;
+      display: -webkit-box;
+      -webkit-line-clamp: 3; /* Limit long titles to 3 lines max */
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+
+    .book-title:hover {
+      color: #e74c3c;
+      text-decoration: none;
+    }
+
+    .book-meta {
+      font-size: 0.8rem;
+      color: #a5b8c6;
+      display: flex;
+      align-items: center;
+    }
+
+    .book-meta i {
+      margin-right: 6px;
+      font-size: 0.75rem;
+    }
+    .power-text{
+      color: #3d566e;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .power-text a{
+      color: #3d566e;
+      text-decoration:none;
+    }
+    .power-text a:hover{
+      text-decoration:none;
+      color:#c0392b;
+    }
+
+    /* Subtle vertical separation line wrapper for desktop screens */
+    @media (min-width: 768px) {
+      .footer-col-bordered {
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        padding-left: 30px;
+      }
+    }
+
+
+/* ================================== */
+   /* Home page Side bar  */
+   /* Sidebar Parent Element Wrapper Rules */
+/* ============================================= */
+
+.sarpay-sidebar {
+  font-family: 'Pyidaungsu', sans-serif;
+  margin-top: 8px;
+}
+
+.banner-link {
+  display: block;
+  text-decoration: none;
+}
+
+/* Master Aspect Frame box controls */
+.banner-box {
+  position: relative;
+  width: 100%;
+  height: 200px; /* Standard row banner height */
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  background-color: #000000;
+}
+.banner-box-uec{
+  position: relative;
+  width: 100%;
+  height: 200px; /* Standard row banner height */
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+/* Reduced height rule matching the two-column row split card layout */
+.banner-box{
+  height: 200px;
+}
+.compact-box {
+  height: 190px;
+}
+
+/* Fit handle behavior for rendering inside fixed height blocks */
+.banner-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.banner-box-uec img {
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Deep Slate Translucent Mask Filter */
+.mask-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(69, 90, 112, 0.6); /* Rich semi-transparent grey-blue tone */
+  transition: background 0.3s ease;
+  z-index: 1;
+  display:none;
+}
+
+/* Desktop Hover Interactive Events */
+.banner-link:hover .banner-box img {
+  transform: scale(1.25);
+}
+
+.banner-link:hover .banner-box-uec img {
+  transform: scale(1.25);
+}
+
+.banner-link:hover .mask-overlay {
+  display:block;
+  background: rgba(36, 49, 62, 0.7);
+}
+
+/* Absolute Banner Text Ribbon Controls */
+.banner-badge {
+  position: absolute;
+  left: 0;
+  width: 80%;
+  height: 70px;
+  background-color: rgba(23, 32, 42, 0.85); /* Solid clear text container */
+  color: #ffffff;
+  padding: 10px 15px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 1.25rem;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Fine-tune for smaller column layouts */
+.banner-badge.font-xs {
+  font-size: 0.95rem;
+  padding: 8px 6px;
+  text-align:center;
+}
+
+/* Position Variations based on video reference frames */
+.banner-badge.badge-center {
+  top: 70%;
+  transform: translateY(-50%);
+  margin-left:5%;
+}
+
+.banner-badge.badge-bottom {
+  bottom: 0;
+}
+
+/* Section Card Header Highlight Bars */
+.section-badge-header {
+  border-left: 5px solid #e74c3c; /* Striking red banner identifier strip */
+  padding-left: 10px;
+  line-height: 1.2;
+ 
+}
+
+.badge-title {
+  font-size: 1rem;
+  font-weight: 700;
+  padding:5px;
+  color: #f9fafa;
+  background-color:#e74c3c;
+   display:inline-block;
+}
+
+/* Micro Thumbnails Actions */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 150px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.text-decoration-none:hover .hover-lift {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.thumb-label {
+  font-size: 0.78rem;
+  line-height: 1.3;
+  word-wrap: break-word;
+}
+
+/* Formatted paragraph body configurations */
+.dev-text {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* for News  */
+/* ====================== */
+/* Top Navigation Header */
+/* Custom stylings to match the original image design */
+
+        /* Top Navigation Header */
+        .news-header {
+            border-bottom: 1px solid #eaeaea;
+            padding: 15px 0;
+            margin-bottom: 25px;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+        .main-title {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.5rem;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+        .breadcrumb-custom {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        .breadcrumb-custom a {
+            color: #6c757d;
+            text-decoration: none;
+        }
+        .breadcrumb-custom .active {
+            color: #e74c3c;
+        }
+
+        /* Main Content Box */
+        .news-container {
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        
+        .news-heading {
+            font-size: 1.25rem;
+            color: #1a2530;
+            font-weight: 600;
+            line-height: 1.4;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+
+        .meta-info {
+            font-size: 0.95rem;
+            color: #e74c3c; /* Reddish tone for meta */
+            margin-top: 15px;
+            margin-bottom: 15px;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+        .meta-info span {
+            margin-right: 20px;
+        }
+
+        .news-body {
+            color: #4a4a4a;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            text-align: justify;
+            font-family: 'Pyidaungsu', sans-serif;
+        }
+/* ============================== */
+/* side bar for news  */
+/* =============================== */
+.popular-posts-section{
+  width: 93%;
+  height:auto;
+  border:1px solid #eaeaea;;
+  padding:4px;
+  margin:0 auto;
+}
+.popular-header{
+  width:100%;
+  height: 40px;
+  text-align: center;
+  color:white;
+  font-family: 'Pyidaungsu', sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 40px;
+  margin:0 auto;
+  background-color: #e74c3c;
+}
+.posts-list{
+  width: 100%;
+  height: auto;
+  list-style: none;
+  padding:0;
+}
+.post-content{
+  color: #3d566e;
+  font-size: 0.95rem;
+  font-family: 'Pyidaungsu', sans-serif;
+  font-weight: bold;
+  padding-top: 5px;
+}
+.post-content a{
+  color: #3d566e;
+  text-decoration:none;
+}
+.post-content a:hover{
+  color: #e74c3c;
+  text-decoration:none;
+}
+.post-date{
+  color: #e74c3c;
+  font-size: 0.85rem;
+}
+
+/* ======================= */
+/* for galleries */
+/* ======================= */
+/* ======================== */
+.gallery-section{
+
+}
+.gallery-title{
+    font-family: 'Pyidaungsu', sans-serif;
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: #3d566e;
+    
+}
+
+.gallery-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 6px;
+    border-radius: 4px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.img-container {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #f8f9fa;
+}
+
+.img-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+}
+
+.hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(179, 29, 29, 0.2);
+    opacity: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.hover-overlay span {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.img-container:hover .hover-overlay {
+    opacity: 1;
+}
+
+.caption {
+    font-size: 0.78rem;
+    color: #555;
+    line-height: 1.4;
+    margin-bottom: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Custom adjustments for the Modal Slider view */
+.modal-content {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    max-height: 80vh;
+    object-fit: contain;
+    background-color: #000;
+}
+/* ======================== */
+/* for swaeson info */
+/* ========================= */
+/* ========================== */
+.photo-news-title , .book-info-title{
+    font-family: 'Pyidaungsu', sans-serif;
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: #3d566e;
+}
+.article-text , .pyithu-book-price{
+  font-family: 'Pyidaungsu', sans-serif;
+  color:#51515F;
+}
+.pyithu-book-price{
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+.detail-read{
+  font-family: 'Pyidaungsu', sans-serif;
+  background-color: #428bca;
+  border-color:#357ebd;
+  color:#fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  padding: 5px;
+}
+.detail-read:hover{
+  background-color: #3071a9;
+  border-color:#285e8e;
+  color:#fff;
+  text-decoration: none;
+}
+
+.pyithu-book-author:hover{
+  color: #e74c3c;
+  text-decoration: none;
+}
+
+/* ============================= */
+/* history */
+/* ============================= */
+.history-ul{
+  list-style: none;
+}
+.history-ul a{
+  color: #3d566e;
+  text-decoration: none;
+  font-family: 'Pyidaungsu', sans-serif;
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+.history-ul li{
+  padding: 5px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.history-ul a:hover{
+  color: #e74c3c;
+  text-decoration: none;
+}
+
+
+@media only screen and (max-width: 990px) {
+
+  .logo-container{
+    width: 100% !important;
+    padding: 0;
+    margin: 0 auto;
+    height: 15vh;
+  }
+  #navbarSupportedContent{
+    background-color: #3d566e;
+    padding: 10px;
+    position: relative;
+    z-index: 1000;
+
+  }
+  .navbar-nav li{
+    border-bottom: 1px solid #44617d;
+  }
+  
+}

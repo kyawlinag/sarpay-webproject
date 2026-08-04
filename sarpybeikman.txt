@@ -1,0 +1,167 @@
+composer create-project laravel/laravel:^11.0 sarpaybeikman
+
+
+/*for bootstrap*/
+
+
+
+npm install bootstrap @popperjs/core
+
+
+
+/******************************/
+for multiple login
+/******************************/
+
+composer require Laravel/Jetstream
+
+php artisan Jetstream:install livewire
+
+
+  New database migrations were added. Would you like to re-run your migrations? (yes/no)
+no
+
+database/migrations/
+..........users_table.php
+
+Schema::create('users', function (Blueprint $table) {
+            $table->id();
+            $table->string('name');
+            $table->string('email')->unique();
+            $table->string('phone')->nullable();
+            $table->string('usertype')->default('user');
+            $table->timestamp('email_verified_at')->nullable();
+            $table->string('password');
+            $table->rememberToken();
+            $table->foreignId('current_team_id')->nullable();
+            $table->string('profile_photo_path', 2048)->nullable();
+            $table->timestamps();
+        });
+
+
+
+
+#Models/User.php
+
+protected $fillable = [
+'name',
+'email',
+'password',
+'phone',
+'usertype'
+],
+
+
+
+php artisan migrate
+
+
+
+register.blade.php
+
+
+
+<div class="mt-4">
+                <x-label for="email" value="{{ __('Email') }}" />
+                <x-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required autocomplete="username" />
+            </div>
+            <div class="mt-4">
+                <x-label for="phone" value="{{ __('Phone') }}" />
+                <x-input id="phone" class="block mt-1 w-full" type="text" name="phone" :value="old('phone')" required autocomplete="phone" />
+            </div>
+
+
+
+app/Actoins/Fortify
+CreateNewUser.php
+
+
+return User::create([
+            'name' => $input['name'],
+            'email' => $input['email'],
+            'phone' => $input['phone'],
+            'password' => Hash::make($input['password']),
+        ]);
+
+
+config/fortify.php
+
+
+'home' => '/home'
+
+
+
+php artisan make:controller AdminController
+
+
+
+web.php
+
+Route::get('/home', [AdminController::class, 'index'])->name('home');
+
+
+AdminController.php
+
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+
+class AdminController extends Controller
+{
+    //
+    public function index()
+    {
+        if(Auth::id()){
+            $usertype = Auth::user()->usertype;
+            if($usertype=='user'){
+                return view('dashboard');
+            }
+            elseif($usertype=='admin'){
+                return view('admin.index');
+            }else{
+                return redirect()->back();
+            }
+        }
+    }
+}
+
+
+
+
+php artisan make:controller NewsController
+
+php artisan make:model Category -mcr( m : Migration , c : Controller , r : Resource )
+
+
+php artisan make:model News -mcr
+
+
+
+news အတွက် table နဲ့ ပြန်ပြမယ့် index page တစ်ခု ရေးပေးပါ ။ title , category တို့ နဲ့ filter လုပ်လို့ ရမယ် form လည်း ပါချင်ပါတယ်
+data-table or pagination နဲ့ ပြချင်ပါတယ် ။ bootstrap သုံးနိုင်ပါတယ်
+
+php artisan make:controller FrontendController
+
+
+php artisan make:model PhotoNews -mcr
+
+php artisan make:model SwaesonPost -mcr
+
+
+php artisan make:request StoreSwaesonPostRequest
+
+php artisan make:model ShwethwayJournal -mcr
+
+php artisan make:model ThutaPadaythar -mcr
+
+php artisan make:model SarpayYaychansin -mcr
+
+php artisan make:model Pyantan -mcr
+
+php artisan make:model NewBook -mcr
+
+php artisan make:model MonthlyBook -mcr
+
+php artisan make:controller DashboardController
